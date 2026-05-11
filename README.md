@@ -34,11 +34,7 @@ npm install
 cp .env.local.example .env.local
 ```
 
-Abre `.env.local` y reemplaza `XXX...` por tu API key real:
-
-```
-ANTHROPIC_API_KEY=sk-ant-api03-tuClaveAquí...
-```
+Abre `.env.local` y reemplaza la cadena de `X` por tu API key real (la que copiaste del dashboard de Anthropic, empieza por `sk-ant-`).
 
 ### 4. Cargar tu propia teoría
 
