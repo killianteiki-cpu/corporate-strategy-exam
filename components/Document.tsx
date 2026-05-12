@@ -15,14 +15,16 @@ const PAGE_MARGIN = 96;    // 1" all around
 const MIN_PAGES = 2;
 
 /**
- * Auto-paginated document: starts with 2 pages, grows as content overflows.
- * Each page is a fixed-height contentEditable div. When a page's scrollHeight
- * exceeds PAGE_HEIGHT, the last child node is moved to the next page (creating
- * a new page if needed). When you delete and a page becomes underfilled, the
- * next page's first child is pulled back.
+ * Auto-paginated document with full-bleed image paste:
+ * - Default: paginated contentEditable pages, text flows across pages.
+ * - Paste/drop an image → it fills the ENTIRE page (816×1056, no padding,
+ *   no margins) as a background. The contentEditable stays on top so you
+ *   can still type over the template if needed.
  */
 export function Document() {
   const [pageCount, setPageCount] = useState(MIN_PAGES);
+  // Per-page full-bleed background images (data URLs). Keyed by page index.
+  const [pageBackgrounds, setPageBackgrounds] = useState<Record<number, string>>({});
   const pageRefs = useRef<(HTMLDivElement | null)[]>([]);
   const isPaginatingRef = useRef(false);
 
@@ -66,12 +68,10 @@ export function Document() {
       while (page.scrollHeight > PAGE_HEIGHT && safetyCounter-- > 0) {
         const lastChild = page.lastChild;
         if (!lastChild) break;
-        // Single child still overflowing — can't split, accept overflow
         if (page.childNodes.length === 1) break;
 
         const nextPage = pages[i + 1];
         if (!nextPage) {
-          // Need a new page — bail, will retry after re-render
           isPaginatingRef.current = false;
           setPageCount((c) => c + 1);
           restoreSelection(saved);
@@ -79,7 +79,7 @@ export function Document() {
         }
         const before = page.scrollHeight;
         nextPage.insertBefore(lastChild, nextPage.firstChild);
-        if (page.scrollHeight >= before) break; // move didn't help
+        if (page.scrollHeight >= before) break;
       }
     }
 
@@ -98,12 +98,13 @@ export function Document() {
       }
     }
 
-    // Trim trailing empty pages, keeping at least MIN_PAGES
+    // Trim trailing empty pages (must also have no background image set)
     let newCount = pages.length;
     while (
       newCount > MIN_PAGES &&
       pages[newCount - 1] &&
-      pages[newCount - 1].childNodes.length === 0
+      pages[newCount - 1].childNodes.length === 0 &&
+      !pageBackgrounds[newCount - 1]
     ) {
       newCount--;
     }
@@ -113,23 +114,30 @@ export function Document() {
 
     restoreSelection(saved);
     isPaginatingRef.current = false;
-  }, []);
+  }, [pageBackgrounds]);
 
-  // Re-paginate after page count changes
   useEffect(() => {
     requestAnimationFrame(paginate);
   }, [pageCount, paginate]);
 
-  /* ── Word-like handlers (same as DocPage) ───────────────────── */
-  function insertImageFromFile(file: File) {
+  /* ── Image as full-page background (template behavior) ───────── */
+  function setPageBackgroundFromFile(pageIndex: number, file: File) {
     const reader = new FileReader();
     reader.onload = () => {
       const dataUrl = reader.result as string;
-      const html = `<img src="${dataUrl}" style="max-width:100%;display:block;margin:6pt 0;" />`;
-      document.execCommand("insertHTML", false, html);
+      setPageBackgrounds((prev) => ({ ...prev, [pageIndex]: dataUrl }));
     };
     reader.readAsDataURL(file);
   }
+  function removePageBackground(pageIndex: number) {
+    setPageBackgrounds((prev) => {
+      const n = { ...prev };
+      delete n[pageIndex];
+      return n;
+    });
+  }
+
+  /* ── Keyboard / paste / drop handlers ────────────────────────── */
   function onKeyDown(e: KeyboardEvent<HTMLDivElement>) {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "s") {
       e.preventDefault();
@@ -140,45 +148,46 @@ export function Document() {
       document.execCommand("insertText", false, "\t");
     }
   }
-  function onPaste(e: ClipboardEvent<HTMLDivElement>) {
-    const items = e.clipboardData?.items;
-    if (items) {
-      for (let k = 0; k < items.length; k++) {
-        const item = items[k];
-        if (item.type.startsWith("image/")) {
+  function makeOnPaste(pageIndex: number) {
+    return (e: ClipboardEvent<HTMLDivElement>) => {
+      const items = e.clipboardData?.items;
+      if (items) {
+        for (let k = 0; k < items.length; k++) {
+          const item = items[k];
+          if (item.type.startsWith("image/")) {
+            e.preventDefault();
+            const file = item.getAsFile();
+            if (file) setPageBackgroundFromFile(pageIndex, file);
+            return; // image as background → don't run pagination, content unchanged
+          }
+        }
+      }
+      // Non-image paste → let browser handle, then paginate
+      setTimeout(paginate, 0);
+    };
+  }
+  function makeOnDrop(pageIndex: number) {
+    return (e: DragEvent<HTMLDivElement>) => {
+      const files = e.dataTransfer?.files;
+      if (!files || files.length === 0) return;
+      for (let k = 0; k < files.length; k++) {
+        const file = files[k];
+        if (file.type.startsWith("image/")) {
           e.preventDefault();
-          const file = item.getAsFile();
-          if (file) insertImageFromFile(file);
-          requestAnimationFrame(paginate);
+          setPageBackgroundFromFile(pageIndex, file);
           return;
         }
       }
-    }
-    setTimeout(paginate, 0);
-  }
-  function onDrop(e: DragEvent<HTMLDivElement>) {
-    const files = e.dataTransfer?.files;
-    if (!files || files.length === 0) return;
-    for (let k = 0; k < files.length; k++) {
-      const file = files[k];
-      if (file.type.startsWith("image/")) {
-        e.preventDefault();
-        insertImageFromFile(file);
-        requestAnimationFrame(paginate);
-        return;
-      }
-    }
+    };
   }
   function onDragOver(e: DragEvent<HTMLDivElement>) {
     if (e.dataTransfer?.types.includes("Files")) e.preventDefault();
   }
   function onInput(e: React.FormEvent<HTMLDivElement>) {
-    // Paginate only if this page overflows or any later page might need pull-back
     const t = e.currentTarget;
     if (t.scrollHeight > PAGE_HEIGHT) {
       paginate();
     } else {
-      // Lighter: only pull-back check via paginate
       requestAnimationFrame(paginate);
     }
   }
@@ -186,37 +195,76 @@ export function Document() {
   /* ── Render ─────────────────────────────────────────────────── */
   return (
     <>
-      {Array.from({ length: pageCount }, (_, i) => (
-        <div key={i}>
-          {i > 0 && <div className="page-gap" />}
-          <div
-            className="relative mx-auto bg-word-page shadow-page"
-            style={{ width: 816, height: PAGE_HEIGHT }}
-          >
+      {Array.from({ length: pageCount }, (_, i) => {
+        const bg = pageBackgrounds[i];
+        return (
+          <div key={i}>
+            {i > 0 && <div className="page-gap" />}
             <div
-              ref={(el) => { pageRefs.current[i] = el; }}
-              className="doc-canvas"
-              style={{
-                padding: `${PAGE_MARGIN}px`,
-                height: "100%",
-                overflow: "hidden",
-                boxSizing: "border-box",
-              }}
-              contentEditable
-              suppressContentEditableWarning
-              data-placeholder=""
-              onKeyDown={onKeyDown}
-              onPaste={onPaste}
-              onDrop={onDrop}
-              onDragOver={onDragOver}
-              onInput={onInput}
-              spellCheck
-              autoCorrect="on"
-              autoCapitalize="sentences"
-            />
+              className="group relative mx-auto bg-word-page shadow-page overflow-hidden"
+              style={{ width: 816, height: PAGE_HEIGHT }}
+            >
+              {bg && (
+                <>
+                  {/* Full-bleed background image: fills 816×1056 exactly, no padding */}
+                  <img
+                    src={bg}
+                    alt=""
+                    draggable={false}
+                    style={{
+                      position: "absolute",
+                      top: 0,
+                      left: 0,
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "fill",
+                      zIndex: 0,
+                      pointerEvents: "none",
+                      userSelect: "none",
+                    }}
+                  />
+                  {/* Remove button (visible on hover over the page) */}
+                  <button
+                    type="button"
+                    onClick={() => removePageBackground(i)}
+                    title="Quitar imagen de fondo"
+                    aria-label="Quitar imagen de fondo"
+                    className="absolute top-2 right-2 z-20 w-6 h-6 flex items-center justify-center rounded-full bg-white/90 border border-word-stroke text-word-ink text-[13px] leading-none opacity-0 group-hover:opacity-100 transition-opacity shadow-sm hover:bg-white"
+                  >
+                    ×
+                  </button>
+                </>
+              )}
+              <div
+                ref={(el) => { pageRefs.current[i] = el; }}
+                className="doc-canvas"
+                style={{
+                  position: "relative",
+                  zIndex: 1,
+                  padding: `${PAGE_MARGIN}px`,
+                  height: "100%",
+                  overflow: "hidden",
+                  boxSizing: "border-box",
+                  // When a background image is present, make the editable area
+                  // transparent so the template shows through. User can still type.
+                  background: bg ? "transparent" : undefined,
+                }}
+                contentEditable
+                suppressContentEditableWarning
+                data-placeholder=""
+                onKeyDown={onKeyDown}
+                onPaste={makeOnPaste(i)}
+                onDrop={makeOnDrop(i)}
+                onDragOver={onDragOver}
+                onInput={onInput}
+                spellCheck
+                autoCorrect="on"
+                autoCapitalize="sentences"
+              />
+            </div>
           </div>
-        </div>
-      ))}
+        );
+      })}
     </>
   );
 }
