@@ -450,46 +450,6 @@ Synergies anchor at value chain stages: **R&D · Procurement · Manufacturing ·
 
 **Take-away to memorize:** Synergies must be *operational* to justify ownership. The **4 C's** classify them. Use the test $V(A) < -C(B) + V(AB)$ before any diversification. **Relatedness lives in resources, not products.**
 
-## 3.9 Case — PepsiCo: The Challenge of Growth through Innovation (Darden UV3910)
-
-**Setting:** PepsiCo's scope decisions 1996–2002 under Roger Enrico, Steve Reinemund, Indra Nooyi.
-
-### Initial situation (1996)
-- Net income falls 28% YoY ($1.6bn → $1.1bn)
-- Restaurant business: 36% of sales, only 19% of operating profit
-- International beverage loses $846M/year
-- BusinessWeek: *"How Coke is Kicking Pepsi's Can"*
-
-### Enrico's strategic reset (mantra)
-*"Stick to the things we do well and do them better. Stop doing things we don't do well — no matter how alluring. Put the power of the entire corporation behind a few very big initiatives."*
-
-### The 4 scope moves (1997-2001)
-
-| Year | Move | Scope logic |
-|---|---|---|
-| 1997 | **Spin-off of Tricon** (Pizza Hut, Taco Bell, KFC) → $10bn | Exits restaurants. Different capabilities; PepsiCo culture ill-suited. Governance costs > Synergies |
-| 1998 | **Acquisition of Tropicana** ($3.3bn) | Enters healthy juices. Covers "before 11 AM" void. Synergy: distribution complement. By 2000: volume +8%, profits +30% |
-| 1999 | **Partial IPO of PBG** (Pepsi Bottling Group, $7bn) | Centralizes bottling. Reduces capital intensity |
-| 2000 | **Merger with Quaker Oats** (~$13bn all-stock) | Acquires **Gatorade** (world leader in sports drinks) + healthy snacks. Frito-Lay distribution for Quaker. Gatorade+Tropicana = 25% of non-carbonated. Indra Nooyi → president |
-
-### Analysis: related or unrelated?
-- **Shared resources:** distribution (Frito-Lay for Quaker), shelf space, brand & marketing, procurement power, "beverage mindset"
-- **4 C's in play:**
-  - *Combination* — pooled procurement
-  - *Connection* — Gatorade + Tropicana cross-selling and bundling
-  - *Customization* — adapting Gatorade to Pepsi's international network
-- **Governance costs controlled** — clear structure, accountability
-
-**Case verdict:** PepsiCo is the **canonical example of related diversification passing the corporate advantage test**. The exit from restaurants (Tricon) shows discipline: *not all diversification fits, even if it brings revenue*.
-
-**Transferable lessons:**
-1. "Chasing growth for its own sake can be destructive"
-2. Refranchising of restaurants (1995) was prelude to spin-off — early mismatch signals matter
-3. Spin-offs are emotionally hard
-4. M&A works with strategic + cultural + financial alignment (Quaker tried in 1996 failed; 2001 worked because stock was high)
-
----
-
 # Session 4 — Vertical Integration & International Diversification
 
 ## Core idea
@@ -647,50 +607,17 @@ Same distance attribute may devastate one industry, be irrelevant to another:
 - **Replication** — go to countries with *low distance* (Walmart Canada = copy of Walmart US)
 - **Arbitrage** — go to countries with *high economic distance* deliberately (garments → Bangladesh)
 
-### Tricon Restaurants (PepsiCo spin-off) — applied CAGE
+### CAGE applied to portfolio rationalization
 
-After spin-off in 1997, TRI had restaurants in 27 countries with very uneven profitability — 2/3 of revenue from just 7 markets. Applying CAGE, TRI rationalized: doubled down on low-CAGE markets (Canada, Mexico, UK, parts of Asia), exited or franchised out high-CAGE markets. *Result: focus on 7-10 core international markets instead of 27.*
+Typical pattern when a multinational has stretched too thin: presence in 25-30 countries with very uneven profitability, where 2/3 of revenue comes from a handful of low-CAGE-distance markets. Applying CAGE rigorously leads to: double down on low-distance markets (where capabilities transfer easily), exit or franchise out high-distance markets where governance costs exceed local profits. Result: focus on 7-10 core international markets instead of 25+.
 
 **Take-away to memorize:** **CAGE = Cultural · Administrative · Geographic · Economic** distance. Replaces or complements GDP-based CPA. **Distance is measurable** (common language → 3× trade; common border → +80%) and **industry-specific** (cement = geographic; wine = cultural; telecom = administrative; garments = economic). Use to: (1) rank markets realistically, (2) decide between *replication* (low distance) and *arbitrage* (high economic distance), (3) avoid the Star TV trap of confusing market size with accessibility.
-
-## 4.8 Case — Coe's: "Play It Safe at Home, or Take a Risk Abroad?" (HBR R1201X)
-
-**Setting:** Stan Windham, CEO of Coe's, US **lease-to-own** chain, attends ribbon-cutting of 1,000th store. Should Coe's test the business model in Mexico?
-
-### Coe's business model
-- **Lease-to-own** furniture, appliances, electronics. No credit check. Weekly/bi-weekly payment.
-- **Customer base:** base of the pyramid in US — families without credit access, volatile income
-- **Competitive advantages:** close customer relationship (home visits), no-litigation product retrieval, refurbishing, scale (~1,000 stores)
-
-### The case for Mexico
-- TAM huge — Mexican base of pyramid > Mexicans in US
-- Young population, urbanization, durable goods demand
-- Low formal credit access — space for lease-to-own
-- Local competitors (Elektra) already do this
-
-### Risks (applying Session 4 frameworks)
-
-| Dimension | Risk in Mexico | Framework |
-|---|---|---|
-| Cultural distance | Base-of-pyramid behavior differs; informal credit networks (tandas) compete | Ghemawat CAGE |
-| Administrative | Different contracts, consumer protection, tax | Ghemawat CAGE |
-| Geographic | Cross-border logistics; need for local warehouses | Ghemawat CAGE |
-| Economic | Lower, more volatile income; smaller ticket; tighter margins | Ghemawat CAGE |
-| NLB FSAs | Which advantages are *truly* transferable? Scoring without credit, refurbishing, operations | Verbeke FSAs |
-| Entry mode | JV with local partner vs wholly-owned subsidiary | Ellis & Williams |
-| Country risk | Insecurity, regulatory changes, FX risk | Country Risk Atlas |
-
-**Recommended verdict:** Coe's success in US rests on a complex social combination of capabilities (informal scoring, customer relationships, refurbishing logistics). Some are *NLB FSAs* (processes, IT). Others are *LB FSAs* (store network, US-customer knowledge). Before Mexico: (a) serious country market screening (not as crisis escape), (b) pilot with JV local partner (Mexican LB FSAs), (c) clear exit mode if KPIs not met in 3-4 years.
-
-**Lesson:** Internationalization ≠ geographic extension of an advantage — it *builds new capabilities if it goes well, destroys value if it goes badly*.
-
----
 
 # Session 5 — Corporate Development through Organic Growth
 
 ## Core idea
 
-Corporate development uses three modes: **Build (organic) · Buy (M&A) · Partner (alliances)**. Companies typically over-rely on one. Capron & Mitchell's data: firms using **all three methods** are **46% more likely to survive** than those defaulting to alliances. This session focuses on *organic growth*: when it's the right path. Olam exemplifies a firm that grew first organically (1989-2004), then turned to M&A (2005+).
+Corporate development uses three modes: **Build (organic) · Buy (M&A) · Partner (alliances)**. Companies typically over-rely on one. Capron & Mitchell's data: firms using **all three methods** are **46% more likely to survive** than those defaulting to alliances. This session focuses on *organic growth*: when it's the right path. Many successful firms grew organically first to build capabilities, then turned to M&A only once they had a clear acquisition logic and the absorptive capacity to integrate targets.
 
 ## 5.1 Recap of Session 4 — including the RAT Test
 
@@ -792,97 +719,38 @@ If contract isn't enough → alliance vs acquisition:
 
 **Take-away to memorize:** Resource gap → ask 3 questions: (1) relevant existing resources? If yes → internal dev. If no → (2) shared value understanding? If yes → contract. If no → (3) deep coordination needed? Light = alliance, deep = M&A. **+46% survival rate** belongs to firms not defaulting to one mode.
 
-## 5.7 Olam vs Nestlé — value chain comparison
+## 5.7 Value Chain Position Determines Acquisition Logic
 
-[Diagrama: Linear value chain FARMING → SOURCING → PROCESSING → BRANDING → DISTRIBUTION → CONSUMER. Olam positioned upstream/midstream, Nestlé positioned downstream]
+[Diagrama: Linear value chain FARMING → SOURCING → PROCESSING → BRANDING → DISTRIBUTION → CONSUMER. Upstream/midstream players (commodity traders, processors) operate on different logic than downstream players (brand owners, retailers)]
 
-| | Olam Group (~$50bn) | Nestlé (~$100bn) |
+Firms at different points in the same industry value chain follow opposite acquisition logics, even within the same sector.
+
+| | Upstream / Midstream (commodity sourcing, processing) | Downstream (consumer brands, retail) |
 |---|---|---|
-| Position | Upstream & Midstream | Downstream |
-| Op. margin | Low single digits | 15-18% |
-| Net profit | ~$500M | ~$10bn |
-| Model | B2B, agricultural sourcing, ingredients processing, commodity exposure | Global consumer brands, pricing power, marketing & R&D |
+| Op. margin | Low single digits | Often 15-18% |
+| Model | B2B, volume-driven, commodity exposure | Brand-led, pricing power, marketing & R&D |
 | Value logic | Volume × Efficiency | Brand × Pricing power |
-| Advantage type | *Operational*: supply chain, risk management, scale | *Intangible asset*: brand equity (Nescafé, KitKat) |
+| Advantage type | Operational: supply chain, risk management, scale | Intangible asset: brand equity, customer loyalty |
 
 ### Strategic question
 
-If downstream captures higher margins, why doesn't Nestlé integrate upstream? Why doesn't Olam move to consumer brands? Because branding and sourcing require **completely different capabilities**. Margin envy destroys value.
+If downstream captures higher margins, why doesn't every consumer-brand firm integrate upstream? Why doesn't every commodity firm move to consumer brands? Because branding and sourcing require **completely different capabilities**. Margin envy destroys value — firms that chase downstream margins without the brand-building capability fail (and vice versa).
 
-### Acquisition logic differs by core
+### Two acquisition logics
 
-| Nestlé — Acquisition as PLATFORM | Olam — Acquisition as EXPANSION |
+| Acquisition as PLATFORM (downstream typical) | Acquisition as EXPANSION (upstream typical) |
 |---|---|
-| Examples: Purina (2001), Starbucks retail (2018) | Examples: ADM Cocoa (2015), processing assets across origins |
 | Logic: buy brand/capability → scale organically → drive innovation | Logic: add physical capacity → geographic footprint → supply chain control |
+| Goal: deepen the moat | Goal: widen the footprint |
 
 ### Growth Matrix: Mode × Direction
 
 | | DEEPENING (more value from existing assets) | WIDENING (expanding scope & footprint) |
 |---|---|---|
-| **ORGANIC** | **Nestlé Core Logic**: brand extensions, internal R&D, premiumization, pricing power | "Nestlé Dominant Trajectory" |
-| **INORGANIC** | "Olam Dominant Trajectory" | **Olam Core Logic**: asset acquisitions, new commodities, geographic expansion, VI |
+| **ORGANIC** | Brand extensions, internal R&D, premiumization, pricing power | New geography via greenfield, new product lines via internal innovation |
+| **INORGANIC** | Tuck-in M&A to fill capability gaps, bolt-ons to existing brands | Asset acquisitions, new commodities, geographic expansion via M&A, VI |
 
 **Key insight (Capron & Mitchell applied):** The *mode* of acquisition must fit the firm's **resource development path and capability base**. Same industry, opposite logics — both work because each fits its own capability base.
-
-## 5.8 Case — Olam International (HBS 9-509-002)
-
-**Setting:** October 17, 2008. CEO Sunny Verghese watches Olam's stock close at S$1.00 — a 3-year low, less than 1/3 of May 2007 high (S$3.80). Must decide whether to keep M&A strategy through global financial crisis.
-
-### Company in 2008
-- Singapore-based agri-business: cashews, sesame, cocoa, coffee, cotton, rice, sugar, dairy
-- 60 countries; 200,000 suppliers; serves Nestlé, Kraft, Mars, Cadbury
-- FY2008 revenues: S$8.1bn (+50% YoY). Profit: S$167.7M (+54%)
-- Origin: 1989, Verghese's cotton export business in Nigeria for Kewalram Chanrai (KC) Group
-- "Olam" = "transcending boundaries" in Hebrew
-
-### 3 phases of growth
-
-**Phase 1 — Vertical Integration (1986)**: Triggered by Nigeria's FX crisis. KC integrated backward into cotton production via largest plantation in sub-Saharan Africa + outgrower program with 10,000 farmers.
-
-**Phase 2 — Organic Growth (1991-2004)**: "Farm-gate to factory-gate" integration. Six pillars:
-1. **Disintermediation** — skip middlemen, lease storage facilities
-2. **Strategic Procurement** — sourcing tailored per category, within 2hr flight time
-3. **Supply Chain in Reverse** — import sugar from Asia *into* Ghana/Nigeria using their trading network
-4. **Product Expansion** — cocoa (1992), shea nuts (1991), coffee (1993)
-5. **Forward Integration** — shelling, blanching → direct to food companies
-6. **Geographic Expansion** — "up-country" model from Africa replicated in Asia
-
-**Phase 3 — Inorganic Growth post-IPO (2005-2008)**:
-- Acquisitions: Universal Blanchers, Key Foods, refinery (Indonesia), mill (India)
-- JV with Wilmar International for stevia
-- Challenges: size, public exposure, customer competition, cultural integration
-
-### 3 growth pillars under evaluation in 2008
-1. Focus on core products — leadership across value chain
-2. Look at Africa with new lens — monetize the company's established competency operating across the continent
-3. Monetize hidden assets — up-country network, risk management capabilities
-
-### 2024 Case Update
-
-[Diagrama: Olam Group restructured into 3 separate entities post-2024: (1) ofi - Olam Food Ingredients, (2) Olam Agri sold to SALIC, (3) Remaining Olam Group]
-
-**Sunny Verghese quote:** *"Over the past 30+ years, Olam has built a valuable portfolio of businesses that have achieved leadership positions. **By simplifying our businesses across 3 distinct and coherent groups**, each with a clear vision for profitable growth, it sharpens our focus and provides opportunities to capitalise on key market trends."*
-
-**The 3 distinct coherent groups:**
-1. **ofi (Olam Food Ingredients)** — focused on raw materials and ingredient platforms (cocoa, coffee, dairy, nuts, spices). B2B leader. Headed for separate IPO.
-2. **Olam Agri** — global agribusiness platform. **Sold to SALIC** (Saudi Agriculture & Livestock Investment Company):
-   - 2024: SALIC acquired 44.58% stake for ~$1.78bn (100% equity valuation: $4bn)
-   - Feb 2025 announcement: SALIC to acquire **remaining 64.57%** over 3 years
-3. **Remaining Olam Group** — slim corporate centre with high-margin specialty businesses
-
-### Case verdict — applying every framework of the course
-
-Olam is a **masterclass in sequencing modes**:
-1. Vertical integration when markets failed (Nigeria, 1986)
-2. Organic growth on transferable "up-country" model (1989-2004) — Capron-Mitchell stage 1: relevant existing resources + extend internally
-3. Targeted M&A post-IPO (2005-2008) for product extension where building was too slow
-4. JVs (Wilmar) for R&D where partner had complementary capabilities
-5. **Eventual breakup (2024)** — once each business was strong enough to stand alone, the holding became a *value-trap* (Goold-Campbell-Alexander terms). Selling Olam Agri to SALIC at $4bn crystallizes the value the corporate centre had built but could no longer add to
-
-The "monolithic agri-trader" identity gave way to **3 focused independent units**, with the corporate centre stepping back to where it actually adds value.
-
----
 
 # Session 6 — Company Project · Part I (Group Presentations Framework)
 
@@ -1094,55 +962,25 @@ Buy the **entire business model**. Operate separately. Use as platform for trans
 
 **Take-away to memorize:** Two reasons to acquire — **LBM** (improve current ops — buy resources, plug in, let target die) and **RBM** (transform growth — buy disruptive model, operate separately, pay liberally). Deadly mistake = treating RBM target as LBM (kill the disruptive model) or LBM as RBM (overpay). **Acquisitions won't fix a commoditized firm — nothing will. Skate to where the profits will be.**
 
-## 7.10 Case — Natura's Acquisition of Avon Products (ICMR 319-0284-1)
-
-**Setting:** May 22, 2019. Brazil-based Natura & Co agreed to acquire Avon Products in all-stock deal. Creates world's 4th largest beauty company.
-
-### Deal numbers
-- All-stock deal ~$2bn (with debt assumed)
-- Synergies promised: $150-200M/year
-- Combined revenue: ~$10bn
-- Combined sales reps (door-to-door): ~6.4M
-
-### Two firms — strategic context
-
-| | Natura | Avon |
-|---|---|---|
-| Origin | Brazil, Antônio Luiz Seabra · IPO 2004 | USA, 1885 by David McConnell |
-| Identity | Natural, sustainable, ethical · "wellness" | Direct selling pioneer · door-to-door |
-| Channels | Direct selling + retail · digital growing | Direct selling only · 5M+ Reps |
-| Geography | Latin America strong · The Body Shop, Aesop · USA | Global but losing share |
-| Pre-deal trajectory | Growing · acquired The Body Shop (2017) | Declining; stock down ~95% from 2004 peak |
-
-### Strategic rationale (Session 7 frameworks)
-- **Type:** Horizontal + Market Extension
-- **Christensen lens:** Largely **LBM deal** — Natura wants Avon's reach + reps for its brand-led model. *Risk:* Avon's door-to-door model is being commoditized by digital
-- **Capron & Mitchell:** M&A correct (needed Avon scale + global rep network; alliance wouldn't give integration depth)
-- **4 strategic rationales:**
-  - Market entry ✅ (Avon's geographic reach)
-  - Scale & growth ✅ (4th largest globally)
-  - Synergies ($150-200M)
-  - Capability acquisition (direct selling expertise)
-
-### Risks (classic pre/post-deal problems)
-- **Cultural fit** — Natura's natural/wellness ethos vs Avon's mass-market direct selling
-- **Avon's eroding model** — door-to-door structurally challenged
-- **Geographic complexity** — 100+ countries
-- **Sales rep cannibalization** — Natura 1.7M + Avon 5M overlapping reps in some countries
-
-### Case verdict
-
-Textbook **horizontal M&A with high strategic logic but execution risk**. Synergies are real (procurement, R&D, distribution) but cultural integration and *structural decline of Avon's direct-selling model* create RBM-territory challenges. Christensen's warning: *"acquisitions won't improve the performance of a firm that's being commoditized."* 
-
-Update: Natura has since divested The Body Shop (2023) and Aesop (2023, sold to L'Oréal for $2.5bn) — refocusing on Natura+Avon core. Pattern echoes Olam: **portfolio simplification after over-expansion**.
-
----
-
 # Session 8 — Inorganic Growth: Alliances
 
 ## Core idea
 
-Strategic alliances sit between **internal development and full M&A** on the governance spectrum. Attractive when uncertainty is high, resource gap is shared, alliance can be exited. ~50% of alliance portfolios underperform — the cure is treating alliances as a **5-stage strategic process** (selection → negotiation → execution → exit → portfolio).
+Strategic alliances sit between **internal development and full M&A** on the governance spectrum. Attractive when uncertainty is high, resource gap is shared, alliance can be exited. ~50% of alliance portfolios underperform — the cure is treating alliances as a **5-stage strategic process** (Selection → Deal Negotiation → Execution → Exit → Portfolio), per Hoang & Rothaermel (2016).
+
+## QUICK REFERENCE — The 5 Stages of the Alliance Lifecycle (Hoang & Rothaermel, 2016)
+
+The CANONICAL framework for this course. Memorize these names exactly — they are what the exam expects.
+
+| # | Stage | One-line purpose |
+|---|---|---|
+| 1 | **Selection** | Choose the right partner AND the right strategic fit |
+| 2 | **Deal Negotiation** | Design contract + governance that protects value AND enables execution |
+| 3 | **Execution** | Run the alliance day-to-day, capture knowledge, monitor health |
+| 4 | **Exit** | Define dissolution triggers BEFORE problems appear, plan the unwind |
+| 5 | **Portfolio** (transversal) | Manage all alliances together as a coherent portfolio, not isolated deals |
+
+Stages 1-4 are sequential for any single alliance. Stage 5 is transversal — it runs across ALL alliances the firm has at once.
 
 ## 8.1 Defining Strategic Alliances
 
@@ -1192,17 +1030,112 @@ Three keywords for exam:
 - **Loss of strategic focus** — too many alliances spread attention thin
 - **Hard to track results** — joint outcomes resist single-firm KPIs
 
-## 8.5 Stages of the Alliance Process
+## 8.5 The 5 Stages of the Alliance Lifecycle — DEEP DIVE
 
-[Diagrama: 5-stage horizontal flow: Strategy → Formation & Partner Selection → Design & Governance → Management → with "Evaluation & Learning" as continuous arrow looping back]
+[Diagrama: 5-stage flow. Stages 1→2→3→4 sequential horizontal. Stage 5 (Portfolio) as parallel band running across all four, indicating transversal management]
 
-| Stage | Key activities |
-|---|---|
-| **1. Strategy** | Strategy development · alliance route selected (vs M&A or internal) · clear strategic intent |
-| **2. Formation & Partner Selection** | Identify potential partners · evaluate · approach · check motivation · agree outline terms |
-| **3. Design & Governance** | Negotiate (goals, scope, contributions, revenue/cost sharing, monitoring, conflict resolution) · legal documentation · communication |
-| **4. Management** | Appoint alliance managers · adapt management info systems · integrate operations · align incentives |
-| **5. Evaluation & Learning** (continuous) | Regular health checks · capture lessons · feed back to strategy |
+This is the **canonical framework** of Session 8, taken from Hoang & Rothaermel (2016). The same names are used throughout the rest of the session.
+
+### Stage 1 — SELECTION
+
+**Purpose:** Decide WITH WHOM to ally and WHY. Strategic fit and partner fit matter equally.
+
+**Key questions (Hoang & Rothaermel):**
+- How does this partnership fit each company's strategy?
+- How will the partner contribute strategic value?
+- Will we adequately capture value, or will the partner capture most of it?
+
+**Actions:**
+- Define the strategic intent (R&D, market entry, scale, learning)
+- Screen partner alternatives — don't anchor on the first credible name
+- Evaluate complementarity (capabilities), compatibility (culture, decision speed), commitment (will partner invest?)
+- Sanity-check value capture: who walks away with what if the alliance succeeds?
+
+**Common pitfall:** the false assumption *"we will find good partners"*. The market for partners is crowded (the biotech boom saw ~2,000 ventures chase a few big-pharma alliances; most failed at Selection).
+
+**LEGO example:** post-2010 LEGO shifted from licensing any IP (Star Wars, Harry Potter, Batman, Iron Man) to evaluating partners on bundles of experiences and operational fit. The selection criterion stopped being "does this extend the brand?" and became "can this partner build something LEGO can't build alone?"
+
+### Stage 2 — DEAL NEGOTIATION
+
+**Purpose:** Design the contract and governance structure so that both partners can extract value AND adapt as the alliance evolves.
+
+**Key questions (Hoang & Rothaermel):**
+- Do the terms support both partners in realizing strategic value?
+- Is there adequate balance between protective governance (contractual safeguards) and adaptive governance (room to adjust)?
+- Is there a coordinated handoff from negotiation to execution so knowledge isn't lost?
+
+**Actions:**
+- Define scope crisply — what is in, what is out
+- Allocate decision rights (who decides what, with what veto)
+- Design profit/cost-sharing splits (50/50, 60/40, royalty-based)
+- Build in adaptive clauses: review windows, milestone gates, dispute mechanisms
+- Define exit triggers up front (see Stage 4 — exit is negotiated NOW, not later)
+
+**Common pitfall:** the false assumption *"we will capture reasonable economic value"*. Competitive pressure forces fast deals, partners give away too much because they didn't take time on partner alternatives.
+
+**LEGO example:** each post-2010 alliance was scoped to a single project (e.g. The LEGO Movie, 2014) with explicit options to renew. Compare to old licensing deals that locked LEGO into broad obligations across multiple IPs.
+
+**Pharma example:** GSK + Roche on ibandronate used a 50/50 profit split; BMS + Pfizer on apixaban used 60/40 (BMS took more because they brought the molecule). Each ratio reflects each partner's relative contribution at Stage 2.
+
+### Stage 3 — EXECUTION
+
+**Purpose:** Run the alliance day-to-day. Capture value, capture knowledge, surface problems early.
+
+**Key questions (Hoang & Rothaermel):**
+- Is there adequate communication, resource allocation, decision-making, and staffing on both sides?
+- Are there regular health assessments?
+- How do we leverage experience with this partner (or similar past alliances) into better execution?
+
+**Actions:**
+- Appoint dedicated alliance managers on each side (not "and other duties as assigned")
+- Build a shared management information system — both partners see the same KPIs
+- Align incentives — alliance staff bonuses tied to alliance results, not just home-firm results
+- Combine contractual safeguards (e.g. brand integrity clauses) with creative flexibility (don't micromanage the partner)
+- Institutionalize the function — Eli Lilly created an Office of Alliance Management; LEGO has internal partnership capabilities
+
+**Common pitfall:** the false assumption *"the alliance will keep serving needs over time"*. Coordination and monitoring costs are hard to estimate; small problems escalate when no one owns the relationship.
+
+**LEGO example:** The LEGO Movie execution combined Animal Logic (animation, contractual scope) with Warner Bros (finance and distribution). LEGO retained brand integrity via clauses while letting the creative partners do creative work.
+
+**Renault-Nissan example (failure mode):** execution worked brilliantly under Carlos Ghosn (1999-2018), but the alliance was *person-dependent*. When Ghosn was arrested in 2018, the execution layer collapsed because no one had institutionalized the coordination beyond him.
+
+### Stage 4 — EXIT
+
+**Purpose:** Define HOW and WHEN the alliance ends, BEFORE the relationship goes sour. Exit is part of the original deal, not an emergency response.
+
+**Key questions (Hoang & Rothaermel):**
+- What are the specific dissolution triggers (missed milestones, cost overruns, goal achieved, strategic divergence)?
+- How does ending this alliance affect the rest of the portfolio?
+- How will the exit be communicated to employees, customers, and the market?
+
+**Actions:**
+- Negotiate exit triggers up front (during Stage 2)
+- Define buyout clauses, IP ownership at exit, non-compete windows
+- Plan the unwind logistically (employees, contracts, customer relationships)
+- Manage stakeholder narrative — "alliance achieved its goal" beats "alliance failed"
+
+**Most alliances aren't meant to last forever.** Many LEGO partnerships were scoped to one project with deliberate ending. Tesla-Toyota ended quietly in 2017 once Toyota had learned what it needed about EVs — a "learning race" reaching its natural conclusion.
+
+**Common pitfall:** treating exit as a crisis. Alliances without pre-defined exit triggers tend to drag on past the point of value, locking in commitments after the strategic rationale has disappeared.
+
+### Stage 5 — PORTFOLIO (transversal)
+
+**Purpose:** Manage ALL the firm's alliances together as a coherent portfolio, not as isolated deals. This stage is not sequential — it runs across all other stages, all the time.
+
+**Key questions (Hoang & Rothaermel):**
+- Are there gaps or redundancies in the current alliance configuration?
+- How does our alliance portfolio compare to competitors'?
+- How does it support the firm's reputation as a "partner of choice"?
+
+**Actions:**
+- Map all active alliances against strategic priorities (R&D, distribution, market entry, learning)
+- Identify gaps (capabilities you need but aren't sourcing through any alliance) and redundancies (multiple alliances doing the same thing)
+- Balance the portfolio: leveraging alliances (low risk, exploit known capabilities) + exploratory alliances (high risk, high learning)
+- Build a "partner of choice" reputation — firms that treat partners well attract better future partners
+
+**LEGO example:** post-2010 LEGO deliberately balanced its portfolio between leveraging known IP partnerships (safer, established brand extension) and exploratory partnerships like the 1990s MIT Media Lab collaboration that produced MindStorms. Same firm, two very different risk profiles, managed as a coherent portfolio.
+
+**Tesla example:** Elon Musk treated Daimler (2009 cash injection + engineering), Toyota (2010 NUMMI factory access), and Panasonic (Gigafactory battery supply) **not as discrete deals** but as components of a coherent strategy. Together they de-risked Tesla's ramp-up; individually any one of them would have been less valuable.
 
 ## 8.6 Industry Alliance Examples (Ankura)
 
@@ -1224,93 +1157,97 @@ Three keywords for exam:
 - **Aerospace & Defense** → capital intensity + government customers → "risk sharing" and "teaming"
 - **Retail** → low-cost data & channel sharing → mostly non-equity, customer access focus
 
-## 8.7 Two real-world alliance timelines
+## 8.7 Two real-world alliance timelines — mapped to the 5 stages
 
 ### Renault-Nissan(-Mitsubishi) Alliance — the cautionary tale
 
-| Year | Event |
-|---|---|
-| 1996 | Ghosn joins Renault. 20bn-franc cost-cutting plan. Profitability 3× by 1998 |
-| 1999 | Renault rescues Nissan (3 years of losses). "Nissan Revival Plan" |
-| 2000 | Nissan hits goals 1yr early after 21,000 job cuts (14% workforce). Ghosn becomes CEO Nissan. Nissan ~50% of Renault's net profit |
-| 2002 | "Nissan 180" plan: +1M vehicles by 2005 |
-| 2013 | Common platform plan; €10bn annual savings target by 2022 |
-| 2016 | Nissan takes controlling stake in Mitsubishi. Ghosn chairs all three |
-| 2017 | Records profits. Alliance sells 10M+ vehicles — among world's biggest |
-| **2018** | **Ghosn arrested in Japan** on charges of underreporting salary. Fired as alliance chairman |
-| 2019 | New chairman (Senard). Tensions when Renault tries to tighten capital ties |
-| Dec 2019 | Ghosn escapes Japan to Lebanon |
-| 2020 | COVID losses. Senard rules out merger |
-| 2025 | **Renault reactivates talks with Foxconn over selling Nissan stake** |
+| Year | Event | Stage in play |
+|---|---|---|
+| 1996 | Ghosn joins Renault. 20bn-franc cost-cutting plan. Profitability 3× by 1998 | Pre-alliance |
+| 1999 | Renault rescues Nissan (3 years of losses). "Nissan Revival Plan". Cross-equity structure: Renault 43% of Nissan, Nissan 15% non-voting of Renault | Stage 1-2 (Selection + Deal Negotiation) — the asymmetric capital structure that would later create chronic tension |
+| 2000 | Nissan hits goals 1yr early after 21,000 job cuts (14% workforce). Ghosn becomes CEO Nissan. Nissan ~50% of Renault's net profit | Stage 3 (Execution) — early wins |
+| 2002 | "Nissan 180" plan: +1M vehicles by 2005 | Stage 3 |
+| 2013 | Common platform plan; €10bn annual savings target by 2022 | Stage 3 (deepening operational integration) |
+| 2016 | Nissan takes controlling stake in Mitsubishi. Ghosn chairs all three | Stage 5 (Portfolio expansion) — but person-dependent governance |
+| 2017 | Records profits. Alliance sells 10M+ vehicles — among world's biggest | Stage 3 peak |
+| **2018** | **Ghosn arrested in Japan** on charges of underreporting salary. Fired as alliance chairman | Stage 3 collapse — institutional coordination never replaced the person who held it together |
+| 2019 | New chairman (Senard). Tensions when Renault tries to tighten capital ties | Stage 4 confusion — no pre-agreed exit triggers, partners improvise |
+| Dec 2019 | Ghosn escapes Japan to Lebanon | — |
+| 2020 | COVID losses. Senard rules out merger | Stage 4 stuck — neither exit nor recommit |
+| 2025 | **Renault reactivates talks with Foxconn over selling Nissan stake** | Stage 4 finally — selling Nissan stake = exit by attrition, 26 years after Selection |
 
-**Lessons from Renault-Nissan:**
-- **Alliances are person-dependent** — Ghosn was the glue
-- Structural inequality (43%/15%) created chronic tension
-- Even most successful alliance can hit walls when ownership and governance interests diverge
+**Lessons mapped to the 5 stages:**
+- **Stage 1-2 failure (deal design):** Asymmetric cross-equity (43% vs 15% non-voting) embedded a structural inequality at the very start. The deal negotiation prioritized urgent rescue over long-term governance balance. Stage 2 sets the ceiling for everything that comes after.
+- **Stage 3 success:** Operational execution under Ghosn was textbook — shared platforms, joint procurement of 3.5M components, €10bn target savings. Execution can hide governance debt for years.
+- **Stage 3 hidden risk:** Alliances become **person-dependent** when no one institutionalizes the coordination. Ghosn was the glue; nothing existed to replace him.
+- **Stage 4 failure:** No pre-agreed exit or recommit triggers. After 2018, partners spent 7 years in limbo because the original deal didn't anticipate how to unwind.
 
 ### Tesla-Toyota — the alliance that quietly ended
 
-- **2010:** Toyota takes $50M stake in Tesla. Tesla acquires NUMMI plant for $42M
-- **2011:** Joint development of RAV4 EV in Canada — ~2,500 units over 3 years
-- **2014-2016:** Cultural clashes, recalls. Toyota forms own EV unit (2016)
-- **2017:** Toyota sells Tesla stake. Spokeswoman: *"the sale marks the end of collaboration"*
+| Year | Event | Stage in play |
+|---|---|---|
+| 2010 | Toyota takes $50M minority stake in Tesla. Tesla acquires NUMMI plant from Toyota for $42M | Stage 1-2 — Selection on complementary needs (Toyota wants EV knowledge, Tesla wants factory + cash) |
+| 2011 | Joint development of RAV4 EV in Canada — ~2,500 units over 3 years | Stage 3 — narrow-scope execution |
+| 2014-2016 | Cultural clashes, recalls. Toyota forms own internal EV unit (2016) | Stage 3 deterioration — "learning race" tilts |
+| 2017 | Toyota sells Tesla stake. Spokeswoman: *"the sale marks the end of collaboration"* | Stage 4 — clean exit |
 
-Classic "learning race" outcome — Toyota learned enough about EVs to want to do it alone.
+**Lessons mapped to the 5 stages:**
+- **Stage 1 logic:** A "learning race" was implicit from the start — Toyota allied to acquire EV capability, Tesla allied to acquire manufacturing capability. Both partners knew this at Selection; neither named it.
+- **Stage 4 strength:** Toyota exited cleanly once it had learned what it needed (own EV unit formed 2016, stake sold 2017). The exit was orderly because the underlying logic (learning race) had a natural finish line.
+- **Counterpoint to Renault-Nissan:** Tesla-Toyota was a *short, scoped* alliance with a clear strategic intent; Renault-Nissan was an open-ended structural marriage. Different Stage 1 intent → very different Stage 4 dynamics decades later.
 
 ## 8.8 Reading — Hoang & Rothaermel (2016), "How to Manage Alliances Strategically"
 
-**Thesis:** ~50% of alliance portfolios underperform. Capability comes from **treating alliances as a 5-stage strategic process**, not standalone deals. Tesla's early alliances (Daimler, Toyota, Panasonic) show even small companies can use alliances strategically — but most managers make 3 false assumptions.
+This is the source of the canonical 5-stage framework already detailed in section 8.5. This section captures the *additional* insights from the reading.
 
-### 3 false assumptions managers make
+**Thesis:** ~50% of alliance portfolios underperform. Capability comes from treating alliances as the 5-stage process (see 8.5), not as standalone deals. Most managers fail because of **3 false assumptions** and because they don't distinguish between two types of alliance experience.
 
-1. **"We will find good partners"** — market for partners is crowded. Biotech boom: ~2,000 ventures sought big pharma alliances, few succeeded
-2. **"We will capture reasonable economic value"** — competitive pressure forces fast deals; not enough time on partner alternatives. Often give away too much
-3. **"The alliance will keep serving needs over time"** — coordination/monitoring costs hard to estimate; problems escalate
+### The 3 false assumptions managers make
 
-### 5-stage framework — managing alliances effectively
+1. **"We will find good partners"** — the market for partners is crowded. Biotech boom: ~2,000 ventures sought big-pharma alliances, only a small fraction succeeded. *Affects Stage 1.*
+2. **"We will capture reasonable economic value"** — competitive pressure forces fast deals, leaving too little time on partner alternatives or term-sheet design. Firms often give away more than they realize. *Affects Stage 2.*
+3. **"The alliance will keep serving needs over time"** — coordination and monitoring costs are systematically underestimated. Small problems escalate because no one owns the relationship continuously. *Affects Stages 3 and 4.*
 
-| Stage | Key questions |
-|---|---|
-| **1. Selection** | How does partnership fit each company's strategy? · How will partner contribute strategic value? · Will we adequately capture value? |
-| **2. Deal Negotiation** | Do terms support partners in realizing strategic value? · Adequate balance of protective vs adaptive governance? · Coordinated handoff to leverage knowledge into execution? |
-| **3. Execution** | Adequate communication, resource allocation, decision-making, staffing? · Regular assessments? · How leverage experience with this/similar partners? |
-| **4. Exit** | Specific dissolution triggers (missed milestones, cost overruns, goal achieved)? · How affects portfolio? · How communicated to stakeholders? |
-| **5. Portfolio** | Gaps/redundancies in current configuration? · How compares to competitors'? · How supports "partner of choice" reputation? |
+### LEGO case — the canonical turnaround
 
-### LEGO case — alliance turnaround in action
+After near-bankruptcy in the early 2000s, LEGO grew from $1bn (2005) to $5bn+ (2015) by rebuilding its alliance approach across all 5 stages.
 
-After near-bankruptcy early 2000s, LEGO grew $1bn (2005) → $5bn+ (2015) by transforming alliance approach:
+**Old approach (pre-2010):** licensed any IP that could extend the brand (Star Wars, Harry Potter, LOTR, Batman, Simpsons, Iron Man). LEGO didn't own the IP but absorbed manufacturing, distribution, and promotion costs. Value flowed mostly to IP partners. This was Stage 1 failure — selecting partners on "brand extension" alone with no Stage 2 discipline on value capture.
 
-**Old approach:** licensed any IP extending the brand (Star Wars, Harry Potter, LOTR, Batman, Simpsons, Iron Man). Lego didn't own IP but invested in manufacturing/distribution/promotion — **value mostly flowed to partners**.
+**New approach (post-2010):** selective alliances with strategic + operational fit, deliberately scoped at Stage 2.
+- **The LEGO Movie (2014):** $60M budget, $450M+ box office. Animation by Animal Logic; finance and distribution by Warner Bros. The partnership was deliberately scoped to one project with an option to renew. Stage 2 discipline created Stage 4 simplicity — when the movie was done, the alliance was done.
+- **MIT Media Lab (1990s):** produced MindStorms programmable robots and a generation of fan engagement. Pure Stage 1 Selection on exploratory value, not on existing brand fit.
 
-**New approach (post-2010):** selective with strategic + operational fit
-- The LEGO Movie (2014, $60M budget, $450M+ box office). Animation by Animal Logic; finance + distribution by Warner Bros. Each partnership scoped to one project with option to renew
-- MIT Media Lab partnership (1990s) → MindStorms programmable robots → fan base
-
-### Lessons by stage from LEGO
-
-- **Selection:** evaluate on bundles of experiences, not just brand-extension potential
-- **Negotiation:** define scope crisply — limited to single project with option for future
-- **Execution:** combine contractual safeguards (brand integrity) + creative flexibility. Dedicated alliance function (Eli Lilly: Office of Alliance Management)
-- **Exit:** negotiate triggers up front. Most LEGO partnerships weren't meant to last forever
-- **Portfolio:** balance leveraging existing know-how (licensing, low risk) with exploratory (high risk, high learning, like MIT)
+LEGO's lesson: every stage compounds. A good Stage 1 makes Stage 2 easier; clean Stage 2 makes Stages 3-4 manageable; deliberate Stage 5 portfolio management balances exploitation (licensing) with exploration (MIT).
 
 ### Two types of alliance experience that matter
 
-- **General alliance experience** (breadth across different partners) → **positive effect** with diminishing returns
-- **Partner-specific alliance experience** (repeating with same partner) → **negative effect** on R&D project performance. Familiarity breeds blind spots
+Empirical finding from Hoang & Rothaermel:
+- **General alliance experience** — breadth across different partners → **positive effect** on alliance performance, with diminishing returns. The firm learns generic capabilities (how to negotiate, how to design governance, how to staff alliance teams).
+- **Partner-specific alliance experience** — repeating with the same partner → **negative effect** on R&D project performance. Familiarity breeds blind spots; teams stop questioning assumptions, miss new context, replay old playbooks.
 
-Smaller companies move down learning curve faster (less internal complexity, stronger incentives).
+Implication: rotate partner combinations to keep general experience high without locking into partner-specific complacency.
+
+Smaller companies move down the learning curve faster than large incumbents — less internal complexity, stronger incentives per deal, less politics.
 
 ### Tesla — strategic alliance as growth engine
 
-- **2009 Daimler:** $50M cash injection + engineering expertise → saved from bankruptcy
-- **2010 Toyota:** NUMMI manufacturing facility access (later bought for $42M)
-- **Panasonic:** joint $5bn Gigafactory in Nevada — battery supply locked in
+A model of Stage 5 portfolio thinking:
+- **2009 Daimler:** $50M cash injection + engineering expertise. Saved Tesla from bankruptcy at a critical moment.
+- **2010 Toyota:** Access to the NUMMI manufacturing facility (later acquired outright for $42M).
+- **Panasonic:** Joint $5bn Gigafactory in Nevada. Battery supply locked in at scale.
 
-Musk treated alliances **not as discrete deals** but as components of a coherent strategy.
+Musk treated alliances **not as discrete deals** but as components of a coherent growth strategy. Each one filled a specific resource gap (cash, factory, batteries) that Tesla couldn't fill internally fast enough. Portfolio coherence at Stage 5 multiplied the value of each individual alliance.
 
-**Take-away to memorize:** Alliances managed via 5 stages: **Selection · Deal Negotiation · Execution · Exit · Portfolio**. Avoid 3 false assumptions ("good partners appear", "we'll capture fair value", "it'll keep working"). Best practice (LEGO, Eli Lilly): **scope each crisply, negotiate exit triggers up front, manage portfolio holistically**. General experience helps; partner-specific can *hurt*. Smaller firms learn faster.
+### Take-away to memorize
+
+Alliances managed via the **5 stages of Hoang & Rothaermel (2016): Selection · Deal Negotiation · Execution · Exit · Portfolio.**
+
+Avoid the **3 false assumptions** ("good partners appear", "we'll capture fair value", "it'll keep working"). 
+
+Best practice (LEGO, Eli Lilly, Tesla): scope each alliance crisply at Stage 2, negotiate exit triggers up front, institutionalize the relationship beyond a single person, manage the portfolio as a whole.
+
+General experience helps; partner-specific experience can hurt. Smaller firms learn faster.
 
 ## 8.9 What firms can do to extract more value
 
@@ -1376,7 +1313,7 @@ Based on Parada & Planellas (2007):
 
 | Logic | Corp-BU Linkage | BU-BU Linkage | Example | Logic |
 |---|---|---|---|---|
-| **Portfolio** | LOW | LOW | Berkshire Hathaway · KKR · Blackstone · GE · Tata Group (until 2024) | BUs fully independent. Corporate strategy = which businesses to enter/fund/exit |
+| **Portfolio** | LOW | LOW | Berkshire Hathaway · KKR · Blackstone · GE (pre-2024 break-up) | BUs fully independent. Corporate strategy = which businesses to enter/fund/exit |
 | **Federal** | LOW | HIGH | Star Alliance · Leading Hotels of the World | Loose confederation of businesses that pass business to one another, jointly lobby, share best practices — without powerful corporate parent |
 | **Leverage** | HIGH | LOW | Trader Joe's · Burberry · Kering | BUs make heavy use of corporate brand, technology, expertise. Stripped of corporate assets, they'd be undifferentiated |
 | **Integrative** | HIGH | HIGH | Disney · IBM | BUs rely both on corporate assets AND each other. Disney theme parks, studios, consumer products, TV all use iconic brands and cross-promote |
@@ -1441,62 +1378,6 @@ But only 1 in 5 executives say their company has an effective process for develo
 - Focus on **where you want to be in the future** — functional and shared service activities should follow shifts in corporate strategy
 
 **Take-away to memorize:** Four logics — **Portfolio** (BUs independent), **Federal** (BUs share with each other but not corporate), **Leverage** (BUs depend on corporate but not each other), **Integrative** (BUs depend on corporate AND each other). Each requires a different corporate strategy *and* a different BU strategy. The parent must justify its existence: businesses must perform better in aggregate than they would alone.
-
-## 9.7 Case — Tata Group: Creating a Corporate Advantage (ISB-005)
-
-**Setting:** December 2012, Tata group's chairman transition from Ratan Tata to Cyrus Mistry. R. Gopalakrishnan reflects on past 15 years.
-
-### Tata Group key facts
-- Revenue grew compounded ~20% annually to **US$100bn in 2011-12**
-- **60% of revenue from outside India**
-- 140 years old, only 5 chairmen
-- "**Tata-ness**" = critical glue binding diverse businesses
-
-### Distinctive structure
-
-Unlike a typical Western conglomerate (M-form), Tata is a **business group (federal structure)**:
-- **Tata Sons** (unlisted parent) holds majority promoter stake in all major Tata companies
-- Individual businesses are **separate companies (legal entities)** — many publicly listed with own board, CEO, shareholders
-- 2/3 of Tata Sons' equity owned by **philanthropic trusts** (Sir Dorabji Tata Trust, Sir Ratan Tata Trust)
-- Founder's philosophy: *"What comes from the people must go back to the people many times over"*
-
-### The "joint family" metaphor
-
-RG describes the relationship through the Indian *haveli* (extended family system):
-- Common property shared by all
-- Some private property belonging to individual members
-- Culture of "live and let live"
-
-### Group services & coordination mechanisms
-
-Two main decision-making bodies (members from Tata Sons, Tata Industries, Tata Services):
-- **Group Executive Office (GEO)** — charts and assesses business activities; identifies 7 business sectors
-- **Group Corporate Centre (GCC)** — protects Tata brand globally; advises affiliates; steers business entry/exit decisions
-
-**Brand Equity Business Promotion (BEBP):**
-- Established 1998 to streamline use of Tata brand
-- 3 versions: full Tata name (Tata Steel) → "A Tata enterprise" (Titan, Voltas, Indian Hotels) → JV companies (Tata Sky)
-- Companies using Tata name pay **0.25% of net annual turnover** (capped at 5% of profit before tax)
-- Most significant mechanism that binds the group together
-- Tied to **Tata Business Excellence Model (TBEM)** and **Tata Code of Conduct (TCoC)**
-
-### Project Prune
-
-Initiative to realize economies of scale and scope across group companies (pooling purchases like computers, media buying). BUT: **no diktat**. Individual companies were **completely free to choose whether to participate**.
-
-- Worked in some areas, not others
-- "In GE or other Indian groups, such measures would have been enforced. But Tata would not do it."
-- Tradeoff: less coordination but more autonomy and entrepreneurial energy
-
-### Tata's parenting logic — Portfolio + light Leverage
-
-In Sull et al. framework, Tata historically sits closer to **Portfolio** (BUs are independent, decisions are decentralized) with elements of **Leverage** (brand, TBEM standards). Different from Disney's Integrative or GE's tight portfolio.
-
-### Case verdict
-
-Tata exemplifies that **parenting style must fit the corporate philosophy**. A strict, top-down portfolio approach would clash with Tata's "Tata-ness" culture. The federal structure provides freedom to listed subsidiaries plus a nurturing relationship with the parent — but trades off coordination benefits. This is **why Project Prune worked partially**: the centre couldn't enforce coordination because the underlying philosophy is "live and let live." Yet the **brand mechanism (BEBP)** provided enough commonality to maintain group identity.
-
----
 
 # Session 10 — Corporate Entrepreneurship & Corporate Venture Capital
 
@@ -1944,7 +1825,7 @@ From FY23 Sustainability Report: *"Our ambition for 2030 is to inspire and enabl
 
 ## Core idea
 
-Sustainability is moving from **reducing harm** ("less bad") to **creating positive impact** (regenerative). Companies face a hotter, scarcer, more open world. The strategic response: **The Big Pivot** (Winston) — radical rethinking of strategy, operations, business philosophy. Case in point: **Familia Torres** moving from sustainability to *regenerative agriculture*.
+Sustainability is moving from **reducing harm** ("less bad") to **creating positive impact** (regenerative). Companies face a hotter, scarcer, more open world. The strategic response: **The Big Pivot** (Winston) — radical rethinking of strategy, operations, business philosophy. Frontier industries (agriculture, food, energy, materials) are leading the shift from sustainability as compliance to *regenerative business models* as competitive advantage.
 
 ## 12.1 Reading — Winston (2014), "Resilience in a Hotter World"
 
@@ -2009,80 +1890,13 @@ So far, most companies have pursued **incremental improvements** with quick-payb
 
 **Take-away to memorize:** The Big Pivot = strategic, operational, philosophical shift to compete in a **hotter, scarcer, more open world**. Move beyond incremental "table stakes" (energy efficiency) to: **vision** (science-based goals + radical innovation), **valuation** (price natural capital, redefine ROI), **collaboration** (governments, NGOs, peers, customers). Resilience becomes a competitive advantage; sustainability becomes business model innovation, not CSR.
 
-## 12.2 Case — Familia Torres: From Sustainability to Regenerative Agriculture (ESADE SKE-205)
-
-**Source:** Alfred Vernis, Marcel Planellas, Verónica Devenin. Social Enterprise Knowledge Network (SEKN), October 2022.
-
-**Setting:** Beginning of 2022, post-pandemic. Familia Torres is defining a sustainability strategy for the future. The Spanish family winemaking company (Penedès, Catalonia) has already mitigated and adapted to climate change. Miguel Torres Maczassek (5th-generation CEO) must search for new terroirs at higher altitudes to find the right balance of heat during day and cool nights, in order to achieve quality wines. They are also moving to recover local ancestral varieties resilient to the new climate scenario.
-
-### Miguel Torres Maczassek quote
-
-> *"We are actively fighting to reduce carbon emissions. At the same time, we are taking steps to adapt: not only are we planting vines at higher altitudes, we are also taking stock of the changes needed to preserve local viticulture in places where we have worked the land for hundreds of years. Now more than ever, we must return to nature all that it has given us."*
-
-### The emerging trend: Regenerative Agriculture
-
-Climate change creates the threat of **water scarcity** + **soil ability to absorb CO₂ reduced** (due to centuries of conventional farming practices).
-
-Miguel Torres Maczassek brought into discussion an emerging trend called **"reducing harm"**, which already had been proved successful in several small-scale wine production. Regenerative agriculture proposes practices diametrically opposed to conventional agriculture:
-
-- **Promise of regenerating soils** — reverse the degradation
-- **Recover biodiversity**
-- **Recover local water cycle**
-- **Increase resilience and productivity of the land**
-
-By doing so, it also **recovers the capacity of soil to absorb carbon**, which would help mitigate climate change.
-
-### Familia Torres key facts
-
-- Founded 1870 in Penedès (Catalonia, Spain)
-- 5th generation (Miguel Torres Maczassek leads after his father Miguel A. Torres)
-- Vineyards in Spain, Chile (Miguel Torres Chile, 1979), California (Marimar Estate, 1986)
-- One of the **most sustainable wineries in the world** — repeatedly recognized
-- Pioneer in addressing climate change in the wine industry since the 2000s
-- **Torres & Earth program** (2008) — investing 11% of profits in climate adaptation
-- Member of International Wineries for Climate Action (IWCA), co-founded with Jackson Family Wines
-- Already reduced CO₂ emissions per bottle by 36% (2008 baseline)
-
-### Strategic evolution
-
-| Phase | Focus |
-|---|---|
-| **Phase 1 — Mitigation** (2000s) | Reduce emissions; energy efficiency; renewable energy in wineries |
-| **Phase 2 — Adaptation** (2010s) | Move vineyards to higher altitudes; recover heat-resistant ancestral varieties (Forcada, Querol, Pirene, Garró, Selma Blanca) |
-| **Phase 3 — Regeneration** (2020s) | Regenerative agriculture: cover crops, no-till, rotational grazing, agroforestry, restoring biodiversity, soil carbon sequestration |
-
-### The strategic question
-
-Familia Torres has the dilemma: **how to translate regenerative agriculture from pilot-scale to all 2,500+ hectares**, and **how to convince other wineries and farmers** to adopt these practices (industry-wide change)?
-
-### Key tensions
-
-1. **Short-term costs vs long-term benefits** — regenerative practices have upfront costs and lower yields initially, but recover over years
-2. **Standards & certification** — no agreed standard for "regenerative agriculture" (unlike organic certification)
-3. **Cooperation with peers** — Torres pioneers the path, but for industry-wide impact, peers must follow
-4. **Scaling to suppliers** — Torres also buys grapes from independent growers; how to bring them along?
-5. **Brand communication** — explaining "regenerative" to consumers without it sounding like greenwashing
-
-### Familia Torres applying Session 11 frameworks
-
-- **Planetary Boundaries:** Torres is responding to *climate change* and *biosphere integrity* boundaries — directly addressing 2 of the 6 transgressed
-- **Doughnut Economics:** Torres is shifting from extractive (degenerative) to regenerative — aligned with Raworth's 6th way to think
-- **Marjorie Kelly 5 traits:** Torres' purpose is now planetary regeneration. Family ownership ensures long-term horizon; governance includes natural-systems thinking; finance reinvests in adaptation
-- **Goold-Campbell-Alexander parenting fit:** Torres family is the corporate parent with deep "fit" to vineyards — they bring multigenerational knowledge of terroir, patience, and capital. The parent's skills perfectly match the business needs
-
-### Case verdict
-
-Familia Torres is the **canonical case of how a company can lead an entire industry toward regenerative business models** — by combining family ownership (long-term horizon), pioneering investment (11% of profits), and ecosystem leadership (IWCA, knowledge sharing). The case illustrates Winston's "Big Pivot": **not incremental sustainability** but a fundamental rethinking of what the business is *for*. It's also a powerful example of corporate strategy at the planetary scale — where the corporate centre's role is to *create the conditions for life itself* to keep producing the firm's core inputs (healthy soils, stable climate, resilient ecosystems).
-
-**The Silver Award at the 2022 Annual Meeting of the North American Case Research Association in Niagara, Canada** was given to this case.
-
 ## 12.3 Synthesis: Sustainability as Corporate Strategy
 
 Combining Sessions 11 + 12:
 - **The scientific case** (Rockström) sets the constraints — 6/9 planetary boundaries transgressed; we are putting Earth's stability at risk
 - **The economic case** (Doughnut, Raworth) reframes the goal — thriving in balance, not endless growth
 - **The strategic case** (Winston's Big Pivot) translates this into business strategy — vision, valuation, collaboration
-- **The case studies** (Ørsted, IKEA, Familia Torres) prove it's not theory but practical, profitable, possible
+- **Real-world examples** (Ørsted's pivot from fossil fuels to offshore wind, IKEA's circular ambition, frontier players in regenerative agriculture) prove it's not theory but practical, profitable, possible
 
 Sustainability is now a **core element of corporate strategy** — not a department, not a report, not CSR. It is **a fundamental shift in how value is created, captured, and shared** in the 21st century. Companies that lead this pivot will define the next era of business.
 
@@ -2094,7 +1908,6 @@ Sustainability is now a **core element of corporate strategy** — not a departm
 
 - **Agency Problem** — Conflict between principal (shareholder) and agent (manager), arising from separation of ownership and control. Berle & Means (1932).
 - **Ambidexterity** — Organizational capability to *exploit* the existing business while *exploring* new ones simultaneously.
-- **BEBP (Brand Equity Business Promotion)** — Tata Group's mechanism binding companies through licensing of the Tata brand and adherence to TBEM standards.
 - **Big Pivot (Winston)** — Radical, integrated business transformation to thrive in a hotter, scarcer, more open world.
 - **Build / Buy / Partner** — Three corporate development modes: internal development / M&A / alliance.
 - **Business Model components** (Johnson-Christensen-Kagermann) — Customer Value Proposition · Resources · Processes · Profit Formula.
@@ -2116,7 +1929,7 @@ Sustainability is now a **core element of corporate strategy** — not a departm
 - **CVC (Corporate Venture Capital)** — Investments by corporations in external startups. Three types of bets: window, capability, option.
 - **Doughnut Economics** (Raworth) — Framework combining planetary ecological ceiling + social foundation; the "safe and just space for humanity."
 - **DEAL** — Doughnut Economics Action Lab.
-- **Disintermediation** — Skipping middlemen to go direct (Olam case).
+- **Disintermediation** — Skipping middlemen to go direct, typically by acquiring or building the next stage of the value chain (a downstream brand integrating upstream into sourcing, or an upstream player moving into branded products).
 - **Disruptive Business Model** (Christensen) — Simpler/cheaper offering that takes low-end foothold and moves upmarket. Analysts persistently underestimate growth.
 - **Earth Commission** — Global scientific assessment of safety and justice on planet Earth.
 - **Embedded Economy Diagram** (Raworth) — The economy embedded in society, embedded in the living world. Includes market, state, household, commons.
@@ -2295,8 +2108,6 @@ Sustainability is now a **core element of corporate strategy** — not a departm
 - **7.8 years** — average board tenure S&P 500
 - **$4.9T** — global M&A 2025 (Bain)
 - **+40% YoY** — M&A growth 2024→2025
-- **$1.78bn** — SALIC's 44.58% acquisition of Olam Agri (2024)
-- **$4bn** — Olam Agri 100% equity valuation (2024)
 - **98%** — Ørsted's emissions reduction since 2006
 - **99%** — Ørsted's renewable energy share
 - **$38 trillion** — committed GDP loss by 2050 due to climate (Potsdam Institute)
@@ -2311,4 +2122,4 @@ Sustainability is now a **core element of corporate strategy** — not a departm
 
 *End of Corporate Strategy Class Notes · Sessions 1-12 · ESADE BBA 2026*
 
-*Compiled from lectures by Alfred Vernis, Xavier Mendoza, Esteve Mogas, and Tamyko Ysa, assigned readings (Planellas & Parada, Parada & García-Fau, Aguilera & Judge, Puranam & Vanneste, Osegowitsch & Madhok, Ghemawat, Capron & Mitchell, Christensen et al., Hoang & Rothaermel, Sull et al., Wolcott & Lippitz, Rockström, Raworth, Winston), and cases discussed in class (PepsiCo, Coe's, Olam International, Natura/Avon, Tata Group, Familia Torres).*
+*Compiled from lectures and assigned readings: Planellas & Parada · Parada & García-Fau · Aguilera & Judge · Puranam & Vanneste · Osegowitsch & Madhok · Ghemawat · Capron & Mitchell · Christensen et al. · Hoang & Rothaermel · Sull et al. · Wolcott & Lippitz · Rockström · Raworth · Winston.*
