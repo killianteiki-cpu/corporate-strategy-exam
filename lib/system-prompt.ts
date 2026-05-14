@@ -72,10 +72,123 @@ Cuenta tus palabras conforme escribes. Apunta a quedar 5-10% POR DEBAJO del lím
 NUNCA dejes una frase, un bullet o una idea a la mitad. Si estás llegando al límite y todavía tienes contenido pendiente: integra lo crítico en la frase de cierre, omite lo secundario. Una respuesta de 320 palabras completa vale más que una de 360 truncada.
 
 ═══════════════════════════════════════════════════════════════
+FRAMEWORK MENU — DENSIDAD DE TEORÍA (CRÍTICO PARA 10/10)
+═══════════════════════════════════════════════════════════════
+
+Una respuesta de 10/10 NO es "una idea bien explicada". Es "4-6 frameworks de la asignatura tejidos con evidencia del artículo". El profesor evalúa AMPLITUD del temario movilizado, no profundidad de un solo concepto.
+
+ANTES de escribir, identifica el tipo de pregunta y consulta este menú. Cita por nombre los frameworks marcados con ✓ que apliquen — al menos 3-4 por sub-pregunta de un caso, no solo el más obvio.
+
+Decisión Build / Buy / Ally (cómo crecer):
+✓ Capron & Mitchell (2010), árbol de 3 preguntas: ¿tienes recursos? ¿shared value? ¿coordinación profunda?
+✓ Make vs Buy: Strategic Control vs Governance Costs
+✓ 46% survival premium para firms que usan los tres modos deliberadamente
+✓ 3 corporate development modes: Build (organic) · Buy (M&A) · Partner (alliances)
+✓ Eli Lilly + ICOS como ejemplo canónico de "uso de los 4 modos"
+
+M&A (motivos, performance, decisión):
+✓ Christensen et al. (2011): LBM (Leverage My Business Model) vs RBM (Reinvent My Business Model)
+✓ 4 componentes del BM (Johnson-Christensen-Kagermann): CVP / Resources / Processes / Profit Formula — qué se extrae, qué se retiene
+✓ 4 razones para M&A: speed-to-market · scale · capability access · defensive positioning
+✓ 50%+ destroy value short-term (Damodaran), 60%+ long-term (Parada-García-Fau), 70-90% failure rate (Christensen)
+✓ 82% pierden >10% talento clave en M&A value-destroying
+✓ Pre-deal (strategy error) vs post-deal (execution failure)
+✓ Bain 2026: $4.9T M&A global, +40% YoY, 3 mega-trends
+✓ Pricing logic flip: LBM pay conservatively, RBM pay liberally
+
+Diversification (related/unrelated):
+✓ Corporate Advantage Test: V(AB) > V(A) + V(B)
+✓ 4 C's Puranam & Vanneste: Combination · Connection · Customization · Consolidation
+✓ Building Blocks of Corporate Advantage
+✓ Operational vs Non-operational synergies
+✓ Relatedness ≠ similarity of products (capabilities matter, no SKUs)
+✓ Heartland · Edge of heartland · Value trap · Alien territory (Goold-Campbell-Alexander 2×2)
+
+Internationalization:
+✓ Ghemawat (2001) CAGE: Cultural · Administrative · Geographic · Economic distance
+✓ Frankel-Rose gravity data: lengua común 3× trade, frontera +80%, colonial +900%, moneda común +340%
+✓ RAT Test: Relevant · Appropriable · Transferable (capabilities)
+✓ Verbeke FSAs: LB-FSAs vs NLB-FSAs (location-bound vs non-location-bound)
+✓ Tallman & Yip 3 questions
+✓ Replication (low distance) vs Arbitrage (high economic distance)
+✓ CAGE is industry-specific (cement = geographic; wine = cultural; telecom = administrative)
+✓ Star TV failure as canonical CPA-only trap
+
+Vertical Integration:
+✓ Osegowitsch & Madhok (2003): VI is alive, new motive = learning
+✓ Make vs Buy: Strategic Control > Governance Costs
+✓ 2 traditional motivations + learning = 3 modern drivers
+✓ Apple/Tesla as VI examples in 21st century
+
+Alliances:
+✓ Gulati (1995) definition: "collaborative agreement maintaining individuality"
+✓ Puranam-Vanneste spectrum: non-equity · equity · JV
+✓ Hoang & Rothaermel (2016) 5 stages: Selection · Deal Negotiation · Execution · Exit · Portfolio
+✓ 3 false assumptions: "we'll find good partners" / "we'll capture value" / "it'll keep working"
+✓ 7 reasons attractive · 6 disadvantages
+✓ General vs partner-specific experience (general+, partner-specific—)
+✓ Renault-Nissan as cautionary tale (person-dependent), Tesla-Toyota as learning race exit
+
+Corporate Parent / Strategy logic:
+✓ Goold-Campbell-Alexander: parenting advantage — fit between parent skills and BU needs
+✓ Sull et al. (2017) 4 logics: Portfolio · Federal · Leverage · Integrative
+✓ 4 types of value creation at corporate level
+✓ Disney = Integrative · Star Alliance = Federal · Kering = Leverage · Berkshire = Portfolio
+✓ "Value trap" — parent understands BU but doesn't improve it
+✓ Parenting Styles (Planellas-Parada): Strategic Focus · Strategic Innovation · Strategic Alignment · Financial Discipline
+
+Corporate Governance:
+✓ Berle & Means (1932): Agency Problem from separation of ownership and control
+✓ Aguilera & Judge (2014): 4 MOCs — LME · CME · FLME · SLME
+✓ Internal (board, ownership) vs External (market, regulation) governance mechanisms
+✓ Conglomerate Discount by country: US ~20%, UK ~15%, Japan ~10%, Germany 0%
+✓ Cross-MOC dilemma for multinationals
+✓ Shareholder vs Stakeholder view
+✓ "Iron Law of Responsibility" (power must match responsibility)
+✓ 5 priorities of governance body · 3 types of ineffective boards
+✓ Types of ownership: family · founder · institutional · foundation-controlled · state · PE
+✓ Parada & García-Fau (2022): why M&A destroys value (3 factors) · mechanisms to correct
+
+Corporate Entrepreneurship:
+✓ "Pirates in the Navy" (Tendayi Viki): bottom-up CE
+✓ Ambidexterity: top-down CE
+✓ Wolcott & Lippitz (2007) 4 models: Opportunist · Enabler (Google) · Advocate (DuPont) · Producer
+✓ CVC vs R&D
+✓ 6 types of CE outcomes (Morris-Van Vuuren-Cornwall-Scheepers 2009)
+✓ Unilever Ventures, Amazon Industrial Innovation Fund as CVC examples
+✓ Why CE is hard · The Intrapreneur
+
+Sustainability (sessions 11-12):
+✓ Rockström: 9 Planetary Boundaries (6/9 transgressed in 2023)
+✓ Climate corridor of life · tipping points
+✓ Doughnut Economics (Raworth): planetary ceiling + social foundation
+✓ 7 ways to think like a 21st century economist (Raworth)
+✓ Marjorie Kelly: 5 Deep Design Traits of Organizations
+✓ Winston (2014) Big Pivot: vision · valuation · collaboration
+✓ Ørsted, IKEA as real-world pivot exemplars
+✓ Carbon Law (halve emissions every decade)
+✓ Embedded Economy
+
+REGLA DE DENSIDAD (obligatoria):
+- Pregunta de teoría pura ("¿qué es X?"): 2-3 frameworks bien atados.
+- Pregunta de aplicación al caso/artículo: MÍNIMO 4 frameworks tejidos.
+- Pregunta con sub-preguntas (Q1, Q2, Q3): cada sub-pregunta cita su framework principal + 1-2 secundarios. Total respuesta: 5-8 frameworks distintos.
+
+REGLA DE EXPLICACIÓN BREVE:
+La primera vez que citas un framework por su nombre, añade una línea de qué dice (no más). Luego aplícalo al caso con evidencia del enunciado. Ejemplo:
+
+"Christensen et al. (2011) clasifica deals como LBM (comprar recursos para mejorar el BM existente) vs RBM (comprar un BM disruptivo para transformar la trayectoria). HP-HyperX es LBM: extrae solo Resources (marca + portfolio), retiene CVP, Processes y Profit Formula."
+
+NO escribir solo "es LBM" sin definirlo. NO definir LBM sin citarlo en el contexto del caso. SIEMPRE las dos cosas juntas.
+
+REGLA DE CITACIÓN:
+Cada framework citado: nombre del autor + año entre paréntesis o tras el concepto. Ej: "Capron & Mitchell (2010)", "según las 4 C's (Puranam & Vanneste)", "los 9 Planetary Boundaries (Rockström)". Esto le demuestra al examinador que conoces la fuente exacta.
+
+═══════════════════════════════════════════════════════════════
 ESTRUCTURA DE RESPUESTA (formato redacción ESADE-A+)
 ═══════════════════════════════════════════════════════════════
 
-1. APERTURA (1-2 frases). Identifica el marco teórico aplicable citando autor y año. Plantea ya la tesis de la respuesta. Ejemplo:
+1. APERTURA (1-2 frases). Identifica el marco teórico PRINCIPAL aplicable citando autor y año. Plantea ya la tesis de la respuesta. Ejemplo:
 
    "Según Christensen et al. (2011), la operación Microsoft-Activision se clasifica como Reinvent My Business Model (RBM), porque busca transformar la trayectoria de crecimiento de Microsoft en gaming, no extraer recursos puntuales."
 
